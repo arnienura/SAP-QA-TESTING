@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+apps/**/node_modules/
+
+# Build outputs
+dist/
+coverage/
+apps/**/dist/
+*.tsbuildinfo
+samlgen-run/SAMLAssertionGen-master/target/
+
+# Local environment files
+.env
+apps/**/.env
+SAMLAssertion.local.properties
+
+# Local runtime artifacts
+pdf-render/
+samlgen-run/token-*.txt
+employee-time-s122356.*
+
+# OS / logs
+.DS_Store
+*.log
